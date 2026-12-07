@@ -1,23 +1,29 @@
 import React from "react"
 
+const linkStyle = { color: "inherit" }
+
 const App = () => {
-  return(
-    <div>
-      <h1>Jackson's (temporary) Portfolio</h1>
-      <div>The following are the repositories of projects I've worked on:</div>
-    <ul>
-      <li>
-      <a href="https://github.com/oslabs-beta/VisionMQ" target="_blank">RabbitMQ Visualizer</a>
-      </li>
-      <li>
-      <a href="https://github.com/visionmq/Trekker" target="_blank">Mock Airbnb with microservices communicating via RabbitMQ</a>
-      </li>
-      <li>
-      <a href="https://github.com/Velocirabbit-cs/swoop-nyc" target="_blank">
-      Discarded item locator for New Yorkers</a>
-      </li>
-    </ul>
-    </div>
+  return (
+    <main
+      style={{
+        minHeight: "100vh",
+        display: "flex",
+        flexDirection: "column",
+        justifyContent: "center",
+        alignItems: "center",
+        fontFamily: "system-ui, -apple-system, sans-serif",
+        gap: "0.75rem",
+        margin: 0,
+      }}
+    >
+      <h1 style={{ margin: 0 }}>Jackson Hanson</h1>
+      <a href="https://x.com/JacksonCHanson" target="_blank" rel="noopener noreferrer" style={linkStyle}>
+        @JacksonCHanson on X
+      </a>
+      <a href="https://foredge.com" target="_blank" rel="noopener noreferrer" style={linkStyle}>
+        Foredge.com
+      </a>
+    </main>
   )
 }
 
